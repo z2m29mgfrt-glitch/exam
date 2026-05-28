@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Параметры</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="title">ПАРАМЕТРЫ</div>
+
+        <div class="row-labels">
+            <div class="label-item">
+                Ключевое слово:
+                <span class="help-icon">?</span>
+            </div>
+            <div class="label-item">
+                Показатели:
+                <span class="help-icon">?</span>
+            </div>
+        </div>
+
+        <div class="row-fields">
+            <input type="text" id="keyword" placeholder="Введите ключевое слово">
+            <select id="indicators">
+                <option>по РИНЦ</option>
+                <option>по WoS</option>
+                <option>по Scopus</option>
+            </select>
+        </div>
+
+        <div class="bottom-row">
+            <div class="sort-group">
+                <label>Сортировка:</label>
+                <select id="sort">
+                    <option>по числу публикаций</option>
+                    <option>по году</option>
+                    <option>по цитируемости</option>
+                </select>
+            </div>
+            <div class="order-group">
+                <label>Порядок:</label>
+                <select id="order">
+                    <option>по убыванию</option>
+                    <option>по возрастанию</option>
+                </select>
+            </div>
+            <div class="buttons">
+                <button class="btn-clear">Очистить</button>
+                <button class="btn-search">Поиск</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+    background-color: #f3f4f6;
+    width: 750px;
+    padding: 30px 40px;
+    border-radius: 16px;
+    box-shadow: 8px 8px 12px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #eb2626;
+    margin-bottom: 30px;
+}
+
+.row-labels {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 10px;
+}
+
+.label-item {
+    flex: 1;
+    font-size: 16px;
+    font-weight: 500;
+    color: #2563eb;
+}
+
+.help-icon {
+    display: inline-block;
+    background-color: #eb2626;
+    color: white;
+    text-align: center;
+    width: 18px;
+    height: 18px;
+    line-height: 18px;
+    border-radius: 50%;
+    font-size: 12px;
+    margin-left: 6px;
+}
+
+.row-fields {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 25px;
+}
+
+.row-fields input,
+.row-fields select {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.bottom-row {
+    display: flex;
+    gap: 30px;
+    align-items: flex-end;
+}
+
+.sort-group,
+.order-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sort-group label,
+.order-group label {
+    color: #2563eb;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.sort-group select,
+.order-group select {
+    padding: 8px 10px;
+    border: 1px solid #c6c1c1;
+    border-radius: 4px;
+    min-width: 170px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.btn-clear,
+.btn-search {
+    padding: 8px 25px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn-clear {
+    background-color: #3474ff;
+    color: white;
+}
+
+.btn-search {
+    background-color: #eb2626;
+    color: white;
+}
+
+.btn-clear:hover,
+.btn-search:hover {
+    opacity: 0.9;
+}
